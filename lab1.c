@@ -1,6 +1,6 @@
 include <studio.h>
 int main(){
-	printf("Hello World");
+	printf("Goodbye world");
 	return 0;
 }
 	
